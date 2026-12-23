@@ -5,7 +5,7 @@ const quotes = [
 "Our bond is forever special! 🥰",
 "Life is beautiful with you around! 💕",
 "Our family superstar! 🌟",
-"One photo, a thousand memories! 📸",
+"One Photo, a thousand memories! 📸",
 "Your happiness is our happiness! ❤️",
 "Our favourite person forever! 😘",
 "Behind every smile is a beautiful memory! 💗",
@@ -23,17 +23,17 @@ const quotes = [
 ];
 for (let i = 1; i <= 20; i++) {
     const card = document.createElement("div");
-    card.className = "photo-card";
+    card.className = "Photo-card";
 
     const img = document.createElement("img");
-    img.src = `photos/photo${i}.jpg`;
+    img.src = `Photos/Photo${i}.jpg`;
     img.alt = `Family memory ${i}`;
 
     const caption = document.createElement("p");
     caption.textContent = caption.textContent = quotes[(i - 1) % quotes.length];
         img.onerror = function () {
         this.style.display = "none";
-        caption.textContent = `Please add photo${i}.jpg`;
+        caption.textContent = `Please add Photo${i}.jpg`;
     };
 
     img.onclick = function () {
