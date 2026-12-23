@@ -31,11 +31,15 @@ for (let i = 1; i <= 20; i++) {
 
     const caption = document.createElement("p");
     caption.textContent = caption.textContent = quotes[(i - 1) % quotes.length];
-        img.onerror = function () {
-        this.style.display = "none";
-        caption.textContent = `Please add Photo${i}.jpg`;
-    };
-
+       img.onerror = function () {
+    if (!this.dataset.retry) {
+        this.dataset.retry = "yes";
+        this.src = `photo${i}.jpg`;
+        return;
+    }
+    this.style.display = "none";
+    caption.textContent = `Please add Photo${i}.jpg`;
+};
     img.onclick = function () {
         if (img.naturalWidth === 0) return;
 
