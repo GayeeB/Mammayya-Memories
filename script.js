@@ -23,10 +23,10 @@ const quotes = [
 ];
 for (let i = 1; i <= 20; i++) {
     const card = document.createElement("div");
-    card.className = "Photo-card";
+    card.className = "photo-card";
 
     const img = document.createElement("img");
-    img.src = `Photos/Photo${i}.jpg`;
+    img.src = `Photo${i}.jpg`;
     img.alt = `Family memory ${i}`;
 
     const caption = document.createElement("p");
