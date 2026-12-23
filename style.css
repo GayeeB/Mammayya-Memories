@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090909;
+    color: white;
+    font-family: Georgia, serif;
+}
+
+header {
+    text-align: center;
+    padding: 40px 15px;
+    background: #111;
+    border-bottom: 2px solid #c9a227;
+}
+
+header h1 {
+    color: #d4af37;
+    font-size: 35px;
+}
+
+header p {
+    color: #ddd;
+    margin-top: 12px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+h2 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.gallery-section {
+    padding: 25px;
+    text-align: center;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.photo-card {
+    background: #181818;
+    padding: 10px;
+    border: 1px solid #c9a227;
+    border-radius: 12px;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.photo-card p {
+    color: #e3c56b;
+    padding: 12px 5px;
+}
+
+.qr-section {
+    text-align: center;
+    padding: 40px 15px;
+    margin-top: 40px;
+    background: #171717;
+}
+
+#qrcode {
+    display: inline-block;
+    background: white;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.hint {
+    color: #d4af37;
+}
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.95);
+    z-index: 10;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 75vh;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+}
+
+.lightbox p {
+    color: #d4af37;
+    margin-top: 15px;
+}
+
+#close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #d4af37;
+}
+/* Mamayya Birthday Special Theme */
+
+body {
+    background: linear-gradient(135deg, #ffe0f0, #e6dcff, #fff0f5);
+    color: #713b70;
+    font-family: Georgia, serif;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(135deg, #ff9acb, #bda4ff);
+    text-align: center;
+    padding: 45px 15px;
+    border-bottom: 4px solid #ff69b4;
+    border-radius: 0 0 30px 30px;
+}
+
+header h1 {
+    color: white;
+    font-size: 35px;
+    text-shadow: 2px 2px 5px #b65b9c;
+}
+
+header p {
+    color: white;
+    font-size: 17px;
+}
+
+.welcome {
+    background: white;
+    margin: 25px 15px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 25px;
+    box-shadow: 0 5px 18px #d9a5d9;
+    border: 2px solid #ffc0e0;
+}
+
+.welcome h2 {
+    color: #e04f98;
+}
+
+.welcome p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.gallery-section {
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.qr-section {
+    text-align: center;
+    padding: 30px;
+}
+
+#qrcode {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+#lightbox {
+    z-index: 1000;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+.gallery img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border-radius: 15px;
+}
